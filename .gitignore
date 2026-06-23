@@ -1,0 +1,31 @@
+# Executáveis compilados e binários
+*.exe
+*.out
+*.o
+*.obj
+*.app
+*.bin
+
+# Diretórios de builds e depuração
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.pdb
+*.ilk
+*.idb
+*.dSYM/
+
+# Arquivos e pastas de IDEs
+.vscode/
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.filters
+
+# Arquivos temporários ou de sistema
+*.log
+.DS_Store
+Thumbs.db
